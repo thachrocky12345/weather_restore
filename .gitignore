@@ -1,2 +1,4 @@
 *.pyc
 *.idea/*
+config.bat
+node_modules
